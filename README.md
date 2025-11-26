@@ -6,29 +6,6 @@ This Android app demonstrates **two-way messaging between two activities** using
 - **MainActivity** (First Activity) sends a message to **SecondActivity**.
 - **SecondActivity** (Second Activity) receives the message, allows the user to type a reply, and sends it back to **MainActivity**.
 
-Both activities have their UI elements **centered vertically and horizontally**.
-
----
-
-## Project Folder Structure
-Lifecycle/
-├── app/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/com/example/lifecycle/
-│   │   │   │   ├── MainActivity.java       # First activity
-│   │   │   │   └── SecondActivity.java     # Second activity
-│   │   │   ├── res/
-│   │   │   │   ├── layout/
-│   │   │   │   │   ├── activity_main.xml   # Layout for MainActivity
-│   │   │   │   │   └── activity_second.xml # Layout for SecondActivity
-│   │   │   │   └── values/
-│   │   │   │       └── strings.xml        # App strings
-│   │   │   └── AndroidManifest.xml        # Manifest file declaring activities
-├── build.gradle                             # Project Gradle build file
-└── README.md                                # Project README
-
-
 ## How the App Works
 
 ### **MainActivity**
